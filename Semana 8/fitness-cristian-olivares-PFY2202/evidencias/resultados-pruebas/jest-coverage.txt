@@ -1,0 +1,46 @@
+
+> fitness-cristian-olivares-pfy2202@1.0.0 test:coverage
+> react-scripts test --coverage --watchAll=false --runInBand
+
+--------------------|---------|----------|---------|---------|-------------------
+File                | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
+--------------------|---------|----------|---------|---------|-------------------
+All files           |     100 |    94.28 |     100 |     100 |
+ src                |     100 |      100 |     100 |     100 |
+  App.js            |     100 |      100 |     100 |     100 |
+ src/api            |     100 |      100 |     100 |     100 |
+  graphqlClient.js  |     100 |      100 |     100 |     100 |
+  restClient.js     |     100 |      100 |     100 |     100 |
+ src/components     |     100 |    86.66 |     100 |     100 |
+  CategoryFilter.js |     100 |      100 |     100 |     100 |
+  Header.js         |     100 |      100 |     100 |     100 |
+  MyPlan.js         |     100 |      100 |     100 |     100 |
+  NotFound.js       |     100 |      100 |     100 |     100 |
+  WorkoutCard.js    |     100 |      100 |     100 |     100 |
+  WorkoutDetail.js  |     100 |       80 |     100 |     100 | 20-25
+  WorkoutList.js    |     100 |    83.33 |     100 |     100 | 17-22
+ src/context        |     100 |      100 |     100 |     100 |
+  PlanContext.js    |     100 |      100 |     100 |     100 |
+ src/utils          |     100 |      100 |     100 |     100 |
+  format.js         |     100 |      100 |     100 |     100 |
+  plan.js           |     100 |      100 |     100 |     100 |
+--------------------|---------|----------|---------|---------|-------------------
+PASS src/context/PlanContext.test.js
+PASS src/components/WorkoutDetail.test.js
+PASS src/components/WorkoutList.test.js
+PASS src/App.test.js
+PASS src/components/MyPlan.test.js
+PASS src/components/CategoryFilter.test.js
+PASS src/components/NotFound.test.js
+PASS src/components/Header.test.js
+PASS src/components/WorkoutCard.test.js
+PASS src/api/restClient.test.js
+PASS src/api/graphqlClient.test.js
+PASS src/utils/format.test.js
+PASS src/utils/plan.test.js
+
+Test Suites: 13 passed, 13 total
+Tests:       50 passed, 50 total
+Snapshots:   0 total
+Time:        13.079 s
+Ran all test suites.

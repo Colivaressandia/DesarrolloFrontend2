@@ -6,6 +6,7 @@ Contenido:
   - 01 - Listado y filtros de entrenamientos
   - 02 - Detalle de entrenamiento
   - 03 - Mi plan de entrenamiento
+- resultados-pruebas/: evidencias visuales de las ejecuciones y archivos .txt con la salida completa de Jest, Cypress, ESLint y build.
 
 Resultados de la última validación:
 - Jest + React Testing Library: 50 pruebas aprobadas en 13 suites.

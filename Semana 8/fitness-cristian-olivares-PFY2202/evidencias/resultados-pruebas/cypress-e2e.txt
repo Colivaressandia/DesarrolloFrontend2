@@ -1,0 +1,208 @@
+
+> fitness-cristian-olivares-pfy2202@1.0.0 cy:evidence
+> npm run e2e
+
+
+> fitness-cristian-olivares-pfy2202@1.0.0 e2e
+> concurrently -k -s command-cypress -n api,web,cypress "npm run mock-server" "npm run start:ci" "wait-on http-get://localhost:4000/api/workouts http://localhost:3000 --timeout 120s && npm run cy:run"
+
+[api]
+[api] > fitness-cristian-olivares-pfy2202@1.0.0 mock-server
+[api] > node mock-server/server.js
+[api]
+[web]
+[web] > fitness-cristian-olivares-pfy2202@1.0.0 start:ci
+[web] > cross-env BROWSER=none react-scripts start
+[web]
+[api] Mock API escuchando en http://localhost:4000 (REST: /api/workouts, GraphQL: /graphql)
+[web] (node) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[web] (Use `node --trace-deprecation ...` to show where the warning was created)
+[web] (node) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[web] Starting the development server...
+[web]
+[web] Compiled successfully!
+[web]
+[web] You can now view fitness-cristian-olivares-pfy2202 in the browser.
+[web]
+[web]   Local:            http://localhost:3000
+[web]   On Your Network:  http://<local-network-ip>:3000
+[web]
+[web] Note that the development build is not optimized.
+[web] To create a production build, use npm run build.
+[web]
+[web] webpack compiled [1m[32msuccessfully[39m[22m
+[cypress]
+[cypress] > fitness-cristian-olivares-pfy2202@1.0.0 cy:run
+[cypress] > cypress run
+[cypress]
+[cypress]
+[cypress]
+[cypress] DevTools listening on ws://<local-devtools-session>
+[cypress] Couldn't find tsconfig.json. tsconfig-paths will be skipped
+[cypress]
+[cypress] ====================================================================================================
+[cypress]
+[cypress]   (Run Starting)
+[cypress]
+[cypress]   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+[cypress]   │ Cypress:        13.17.0                                                                        │
+[cypress]   │ Browser:        Electron 118 (headless)                                                        │
+[cypress]   │ Node Version:   v22.19.0 (node.exe)                                    │
+[cypress]   │ Specs:          3 found (01-listado-y-filtros-de-entrenamientos.cy.js, 02-detalle-de-entrenami │
+[cypress]   │                 ento.cy.js, 03-mi-plan-de-entrenamiento.cy.js)                                 │
+[cypress]   │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+[cypress]   └────────────────────────────────────────────────────────────────────────────────────────────────┘
+[cypress]
+[cypress]
+[cypress] ────────────────────────────────────────────────────────────────────────────────────────────────────
+[cypress]
+[cypress]   Running:  01-listado-y-filtros-de-entrenamientos.cy.js                                    (1 of 3)
+[cypress] Browserslist: caniuse-lite is outdated. Please run:
+[cypress]   npx update-browserslist-db@latest
+[cypress]   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[cypress]
+[cypress]
+[cypress]   Listado de entrenamientos
+[web] (node) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+[cypress]     √ muestra los entrenamientos con título, duración y categoría (393ms)
+[cypress]     √ filtra los entrenamientos por categoría y permite volver a verlos todos (298ms)
+[cypress]     √ muestra un error si la API falla y se recupera al reintentar (184ms)
+[cypress]
+[cypress]
+[cypress]   3 passing (2s)
+[cypress]
+[cypress]
+[cypress]   (Results)
+[cypress]
+[cypress]   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+[cypress]   │ Tests:        3                                                                                │
+[cypress]   │ Passing:      3                                                                                │
+[cypress]   │ Failing:      0                                                                                │
+[cypress]   │ Pending:      0                                                                                │
+[cypress]   │ Skipped:      0                                                                                │
+[cypress]   │ Screenshots:  3                                                                                │
+[cypress]   │ Video:        false                                                                            │
+[cypress]   │ Duration:     1 second                                                                         │
+[cypress]   │ Spec Ran:     01-listado-y-filtros-de-entrenamientos.cy.js                                     │
+[cypress]   └────────────────────────────────────────────────────────────────────────────────────────────────┘
+[cypress]
+[cypress]
+[cypress]   (Screenshots)
+[cypress]
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\01-listado-y-filtros-de-entrenamientos.cy
+[cypress]      .js\01-listado-y-filtros-de-entrenamientos-muestra-los-entrenamientos-con-t-tulo
+[cypress]      -duraci-n-y-categor-a.png
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\01-listado-y-filtros-de-entrenamientos.cy
+[cypress]      .js\01-listado-y-filtros-de-entrenamientos-filtra-los-entrenamientos-por-categor
+[cypress]      -a-y-permite-volver-a-verlos-todos.png
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\01-listado-y-filtros-de-entrenamientos.cy
+[cypress]      .js\01-listado-y-filtros-de-entrenamientos-muestra-un-error-si-la-api-falla-y-se
+[cypress]      -recupera-al-reintentar.png
+[cypress]
+[cypress]
+[cypress] ────────────────────────────────────────────────────────────────────────────────────────────────────
+[cypress]
+[cypress]   Running:  02-detalle-de-entrenamiento.cy.js                                               (2 of 3)
+[cypress]
+[cypress]
+[cypress]   Detalle de un entrenamiento
+[cypress]     √ navega desde la lista y muestra ejercicios, repeticiones y calorías (500ms)
+[cypress]     √ muestra un mensaje de error cuando el entrenamiento no existe (109ms)
+[cypress]
+[cypress]
+[cypress]   2 passing (1s)
+[cypress]
+[cypress]
+[cypress]   (Results)
+[cypress]
+[cypress]   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+[cypress]   │ Tests:        2                                                                                │
+[cypress]   │ Passing:      2                                                                                │
+[cypress]   │ Failing:      0                                                                                │
+[cypress]   │ Pending:      0                                                                                │
+[cypress]   │ Skipped:      0                                                                                │
+[cypress]   │ Screenshots:  2                                                                                │
+[cypress]   │ Video:        false                                                                            │
+[cypress]   │ Duration:     1 second                                                                         │
+[cypress]   │ Spec Ran:     02-detalle-de-entrenamiento.cy.js                                                │
+[cypress]   └────────────────────────────────────────────────────────────────────────────────────────────────┘
+[cypress]
+[cypress]
+[cypress]   (Screenshots)
+[cypress]
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\02-detalle-de-entrenamiento.cy.js\02-deta
+[cypress]      lle-de-entrenamiento-navega-desde-la-lista-y-muestra-ejercicios-repeticiones-y-c
+[cypress]      alor-as.png
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\02-detalle-de-entrenamiento.cy.js\02-deta
+[cypress]      lle-de-entrenamiento-muestra-un-mensaje-de-error-cuando-el-entrenamiento-no-exis
+[cypress]      te.png
+[cypress]
+[cypress]
+[cypress] ────────────────────────────────────────────────────────────────────────────────────────────────────
+[cypress]
+[cypress]   Running:  03-mi-plan-de-entrenamiento.cy.js                                               (3 of 3)
+[cypress]
+[cypress]
+[cypress]   Mi plan de entrenamiento
+[cypress]     √ agrega un entrenamiento al plan desde su detalle y lo ve en "Mi plan" (598ms)
+[cypress]     √ marca entrenamientos como completados, conserva el plan al recargar y permite quitarlos (1037ms)
+[cypress]
+[cypress]
+[cypress]   2 passing (2s)
+[cypress]
+[cypress]
+[cypress]   (Results)
+[cypress]
+[cypress]   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+[cypress]   │ Tests:        2                                                                                │
+[cypress]   │ Passing:      2                                                                                │
+[cypress]   │ Failing:      0                                                                                │
+[cypress]   │ Pending:      0                                                                                │
+[cypress]   │ Skipped:      0                                                                                │
+[cypress]   │ Screenshots:  2                                                                                │
+[cypress]   │ Video:        false                                                                            │
+[cypress]   │ Duration:     2 seconds                                                                        │
+[cypress]   │ Spec Ran:     03-mi-plan-de-entrenamiento.cy.js                                                │
+[cypress]   └────────────────────────────────────────────────────────────────────────────────────────────────┘
+[cypress]
+[cypress]
+[cypress]   (Screenshots)
+[cypress]
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\03-mi-plan-de-entrenamiento.cy.js\03-mi-p
+[cypress]      lan-de-entrenamiento-agrega-un-entrenamiento-al-plan-desde-su-detalle-y-lo-ve-en
+[cypress]      -mi-plan.png
+[cypress]   -  <project>     (1000x660)
+[cypress]      -PFY2202\cypress\screenshots\evidencia\03-mi-plan-de-entrenamiento.cy.js\03-mi-p
+[cypress]      lan-de-entrenamiento-marca-entrenamientos-como-completados-conserva-el-plan-al-r
+[cypress]      ecargar-y-permite-quitarlos.png
+[cypress]
+[cypress]
+[cypress] ====================================================================================================
+[cypress]
+[cypress]   (Run Finished)
+[cypress]
+[cypress]
+[cypress]        Spec                                              Tests  Passing  Failing  Pending  Skipped
+[cypress]   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+[cypress]   │ √  01-listado-y-filtros-de-entrenamien      00:01        3        3        -        -        - │
+[cypress]   │    tos.cy.js                                                                                   │
+[cypress]   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+[cypress]   │ √  02-detalle-de-entrenamiento.cy.js        00:01        2        2        -        -        - │
+[cypress]   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+[cypress]   │ √  03-mi-plan-de-entrenamiento.cy.js        00:02        2        2        -        -        - │
+[cypress]   └────────────────────────────────────────────────────────────────────────────────────────────────┘
+[cypress]     √  All specs passed!                        00:04        7        7        -        -        -
+[cypress]
+[cypress] wait-on http-get://localhost:4000/api/workouts http://localhost:3000 --timeout 120s && npm run cy:run exited with code 0
+--> Sending SIGTERM to other processes..
+[api] npm run mock-server exited with code 1
+--> Sending SIGTERM to other processes..
+[web] npm run start:ci exited with code 1
+(node) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
