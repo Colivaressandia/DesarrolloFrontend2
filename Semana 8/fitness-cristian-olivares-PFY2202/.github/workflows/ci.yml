@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Linting (ESLint)
+        run: npm run lint
+      - name: Pruebas unitarias con cobertura (Jest + RTL + MSW)
+        run: npm run test:coverage
+      - name: Pruebas E2E (Cypress)
+        uses: cypress-io/github-action@v6
+        with:
+          install: false
+          start: npm run mock-server, npm run start:ci
+          wait-on: 'http://localhost:4000/api/workouts, http://localhost:3000'
+          wait-on-timeout: 120

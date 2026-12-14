@@ -1,0 +1,8 @@
+[
+  { "id": "1", "title": "Carrera de resistencia", "duration": 45, "category": "cardio" },
+  { "id": "2", "title": "Press y remo con mancuernas", "duration": 50, "category": "fuerza" },
+  { "id": "3", "title": "Yoga matutino", "duration": 30, "category": "flexibilidad" },
+  { "id": "4", "title": "HIIT quema grasa", "duration": 25, "category": "hiit" },
+  { "id": "5", "title": "Ciclismo indoor", "duration": 40, "category": "cardio" },
+  { "id": "6", "title": "Piernas y glúteos", "duration": 55, "category": "fuerza" }
+]

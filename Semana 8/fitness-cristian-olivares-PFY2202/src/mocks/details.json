@@ -1,0 +1,56 @@
+{
+  "1": {
+    "description": "Sesión continua de carrera a ritmo moderado para mejorar la capacidad aeróbica.",
+    "exercises": [
+      { "name": "Trote de calentamiento", "sets": 1, "reps": 1, "calories": 70 },
+      { "name": "Carrera a ritmo constante", "sets": 3, "reps": 1, "calories": 330 },
+      { "name": "Intervalos de velocidad", "sets": 4, "reps": 5, "calories": 120 },
+      { "name": "Enfriamiento caminando", "sets": 1, "reps": 1, "calories": 30 }
+    ]
+  },
+  "2": {
+    "description": "Rutina de fuerza para tren superior enfocada en pecho, espalda y hombros.",
+    "exercises": [
+      { "name": "Press de banca con mancuernas", "sets": 4, "reps": 10, "calories": 120 },
+      { "name": "Remo con mancuerna", "sets": 4, "reps": 12, "calories": 110 },
+      { "name": "Press militar", "sets": 3, "reps": 10, "calories": 90 },
+      { "name": "Curl de bíceps", "sets": 3, "reps": 12, "calories": 60 }
+    ]
+  },
+  "3": {
+    "description": "Secuencia suave de yoga para ganar movilidad y comenzar el día con calma.",
+    "exercises": [
+      { "name": "Saludo al sol", "sets": 5, "reps": 1, "calories": 70 },
+      { "name": "Postura del guerrero", "sets": 3, "reps": 2, "calories": 40 },
+      { "name": "Perro boca abajo", "sets": 3, "reps": 3, "calories": 30 },
+      { "name": "Respiración y relajación", "sets": 1, "reps": 1, "calories": 15 }
+    ]
+  },
+  "4": {
+    "description": "Entrenamiento de intervalos de alta intensidad para maximizar el gasto calórico.",
+    "exercises": [
+      { "name": "Burpees", "sets": 4, "reps": 12, "calories": 150 },
+      { "name": "Mountain climbers", "sets": 4, "reps": 20, "calories": 110 },
+      { "name": "Sentadillas con salto", "sets": 4, "reps": 15, "calories": 120 },
+      { "name": "Plancha dinámica", "sets": 3, "reps": 10, "calories": 60 }
+    ]
+  },
+  "5": {
+    "description": "Clase de ciclismo bajo techo con cambios de resistencia y sprints.",
+    "exercises": [
+      { "name": "Pedaleo de calentamiento", "sets": 1, "reps": 1, "calories": 80 },
+      { "name": "Ascenso con resistencia", "sets": 5, "reps": 2, "calories": 220 },
+      { "name": "Sprints sentado", "sets": 6, "reps": 8, "calories": 130 },
+      { "name": "Recuperación activa", "sets": 1, "reps": 1, "calories": 50 }
+    ]
+  },
+  "6": {
+    "description": "Sesión de fuerza para tren inferior con ejercicios compuestos.",
+    "exercises": [
+      { "name": "Sentadilla con barra", "sets": 4, "reps": 10, "calories": 150 },
+      { "name": "Peso muerto rumano", "sets": 4, "reps": 10, "calories": 140 },
+      { "name": "Zancadas caminando", "sets": 3, "reps": 12, "calories": 100 },
+      { "name": "Puente de glúteos", "sets": 3, "reps": 15, "calories": 70 }
+    ]
+  }
+}

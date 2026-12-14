@@ -1,0 +1,122 @@
+{
+  "name": "fitness-cristian-olivares-pfy2202",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación de seguimiento de entrenamientos (Desarrollo Frontend II - PFY2202, Semana 8)",
+  "engines": {
+    "node": ">=18 <23",
+    "npm": ">=9"
+  },
+  "proxy": "http://localhost:4000",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^9.3.4",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^14.3.1",
+    "@testing-library/user-event": "^14.5.2",
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "cypress": "^13.17.0",
+    "graphql": "^16.9.0",
+    "msw": "^1.3.5",
+    "wait-on": "^9.0.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "start:ci": "cross-env BROWSER=none react-scripts start",
+    "build": "react-scripts build",
+    "mock-server": "node mock-server/server.js",
+    "dev": "concurrently -n api,web \"npm run mock-server\" \"npm start\"",
+    "test": "react-scripts test",
+    "test:coverage": "react-scripts test --coverage --watchAll=false",
+    "lint": "eslint src cypress mock-server cypress.config.js",
+    "lint:fix": "eslint src cypress mock-server cypress.config.js --fix",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:evidence": "npm run e2e",
+    "e2e": "concurrently -k -s command-cypress -n api,web,cypress \"npm run mock-server\" \"npm run start:ci\" \"wait-on http-get://localhost:4000/api/workouts http://localhost:3000 --timeout 120s && npm run cy:run\""
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ],
+    "rules": {
+      "capitalized-comments": [
+        "warn",
+        "always"
+      ],
+      "curly": [
+        "error",
+        "all"
+      ],
+      "eqeqeq": "error",
+      "no-console": "warn",
+      "no-unused-vars": [
+        "error",
+        {
+          "args": "after-used"
+        }
+      ],
+      "no-var": "error",
+      "prefer-const": "error"
+    },
+    "overrides": [
+      {
+        "files": [
+          "cypress/**/*.js",
+          "cypress.config.js"
+        ],
+        "env": {
+          "mocha": true
+        },
+        "globals": {
+          "cy": "readonly",
+          "Cypress": "readonly"
+        }
+      },
+      {
+        "files": [
+          "mock-server/**/*.js"
+        ],
+        "rules": {
+          "no-console": "off"
+        }
+      }
+    ]
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/index.js",
+      "!src/setupTests.js",
+      "!src/mocks/**",
+      "!src/testUtils.js",
+      "!src/**/*.test.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 90,
+        "functions": 90,
+        "lines": 90
+      }
+    }
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

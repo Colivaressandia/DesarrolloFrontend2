@@ -1,0 +1,19 @@
+FITTRACK - EVIDENCIAS DE PRUEBAS
+
+Contenido:
+- Informe-de-calidad-y-pruebas.docx: resumen de funcionalidades, validaciones y resultados.
+- capturas/: 7 capturas obtenidas al ejecutar las pruebas E2E de Cypress.
+  - 01 - Listado y filtros de entrenamientos
+  - 02 - Detalle de entrenamiento
+  - 03 - Mi plan de entrenamiento
+
+Resultados de la última validación:
+- Jest + React Testing Library: 50 pruebas aprobadas en 13 suites.
+- Cobertura: 100 % statements, 100 % functions, 100 % lines y 94.28 % branches.
+- ESLint: aprobado.
+- Build de producción: compilado correctamente.
+- Cypress: 7 pruebas E2E aprobadas en 3 archivos.
+
+Para repetir las pruebas E2E y regenerar las capturas:
+1. Detén cualquier servidor que ya esté usando los puertos 3000 o 4000.
+2. Ejecuta npm.cmd run cy:evidence desde la carpeta del proyecto.
